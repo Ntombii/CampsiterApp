@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">CampsiteCommanderApp</string>
+    <string name="welcome_msg">Welcome to Campsite Commander Application</string>
+    <string name="go_main">Go to main</string>
+    <string name="campsite">Campsite Commander Items:</string>
+    <string name="detailed_view">Detailed View</string>
+    <string name="clear_data">Clear Data</string>
+    <string name="exit">Exit</string>
+    <string name="item_name">Item Name</string>
+    <string name="category">Category</string>
+    <string name="quantity">Quantity</string>
+    <string name="comments">Comments</string>
+    <string name="add_gear">Add Gear</string>
+    <string name="btn_calculate">Calculate</string>
+    <string name="btn_details">Details</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_exit">Exit</string>
+    <string name="back">Back to Base</string>
+</resources>

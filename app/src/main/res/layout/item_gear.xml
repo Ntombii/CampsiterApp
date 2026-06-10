@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal" android:padding="15dp"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+
+    <EditText android:id="@+id/edtItemName" android:hint="@string/item_name" android:layout_width="70dp" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/edtCategory" android:hint="@string/category" android:layout_width="70dp" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/edtQuantity" android:hint="@string/quantity" android:inputType="numberDecimal" android:layout_width="40dp" android:layout_height="wrap_content"/>
+    <EditText android:id="@+id/edtComments" android:hint="@string/comments" android:layout_width="50dp" android:layout_height="wrap_content"/>
+
+    <Button android:id="@+id/btnSave" android:text="@string/add_gear" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+</LinearLayout>

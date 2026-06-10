@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--ST10504583  Ntombozuko Mangcingwana-->
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp"
+        android:background="#ECEFF1">
+
+        <!-- Commander Logo -->
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@drawable/logo"
+        android:gravity="center"
+        android:elevation="4dp"/>
+
+<!--Title of App-->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/welcome_msg"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:textColor="#1A237E"
+            android:layout_marginTop="24dp"/>
+
+    <!--Button to start app-->
+        <Button
+            android:id="@+id/btnStart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/go_main"
+            android:layout_marginTop="40dp"
+            android:backgroundTint="#2196F3"/>
+
+
+    </LinearLayout>
+
